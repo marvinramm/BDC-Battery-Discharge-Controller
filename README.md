@@ -85,9 +85,19 @@ Gerber files and ready-to-flash firmware images are attached to the [releases](h
 
 ## License
 
-© 2022–2023 Marvin Ramm. Open source with attribution:
+The BDC is **open source**:
 
-- Code (`firmware/`): [MIT](LICENSE)
-- Hardware and documentation: [CC BY 4.0](hardware/LICENSE)
+| Part | License |
+|---|---|
+| Code (`firmware/`) | [MIT](LICENSE) |
+| Hardware and documentation | [CC BY 4.0](hardware/LICENSE) |
 
-Commercial use is allowed. Credit "BDC by Marvin Ramm" with a link to this repository. Details are in [LICENSING.md](LICENSING.md).
+| | |
+|---|---|
+| ✅ Private use | free |
+| ✅ Building, modifying and sharing it | free, with **attribution**: credit "BDC by Marvin Ramm" with a link to this repository |
+| ✅ **Commercial use** (selling boards, kits or products based on it) | **allowed**, with the same attribution |
+
+Details are in [LICENSING.md](LICENSING.md).
+
+Copyright © 2022–2023 Marvin Ramm
